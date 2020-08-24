@@ -6,6 +6,7 @@
 
 # Tuesday
 * 9 to 11am: Sarang Harris
+* 10:30am to 12:30pm Hannah Schrager
 
 # Wednesday
 * 8am to 8:45am: Doug
@@ -13,6 +14,7 @@
 
 # Thursday
 * 9 to 11am: Sarang Harris
+* 10:30am to 12:30pm Hannah Schrager
 
 # Friday
 * 9 to 10am: Sarang Harris
