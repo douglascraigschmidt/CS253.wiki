@@ -5,7 +5,7 @@
 * 11am to 1pm: Chris Rorex
 
 # Tuesday
-* 9 to 11am: Sarang Harris
+* 10am to noon: Sarang Harris
 * 10:30am to 12:30pm Hannah Schrager
 
 # Wednesday
@@ -13,7 +13,7 @@
 * 11am to 1pm: Chris Rorex
 
 # Thursday
-* 9 to 11am: Sarang Harris
+* 10am to noon: Sarang Harris
 * 10:30am to 12:30pm Hannah Schrager
 
 # Friday
