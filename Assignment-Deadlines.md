@@ -1,4 +1,4 @@
-The following are the various due dates for the programming assignments in this course:
+The following are the various due dates for the programming assignments in this course (students taking the online CS Master's version of this course add one week to the due dates):
 
 [Assignment 1a](https://github.com/douglascraigschmidt/CS253/tree/master/assignments/assignment1a)
 * Initial submission: Wednesday, September 2nd, 2020
