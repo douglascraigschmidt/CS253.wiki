@@ -84,3 +84,6 @@
 
         `git push origin master`
  
+14. **What is the Form and Content of the Quizzes?**
+
+    The quizzes will be structured as short written answers to questions that are derived from the lectures, questions asked in class and/or on Piazza, and programming assignments.  A good way to study for the quizzes is to (re)watch the videos, (re)read the slides, and review the material covered on Piazza.
