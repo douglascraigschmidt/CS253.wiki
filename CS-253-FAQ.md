@@ -49,7 +49,7 @@
 
 9. **How should student GitLab accounts be created and structured?**
 
-    Each student should create a single GitLab account and submit the ID to the Google Survey sent via email. The GitLab repository should be structured like the assignment folder [here](https://github.com/douglascraigschmidt/CS253/tree/master/assignments), i.e., there should be a separate directory for each assignment. Failure to follow this structure will prevent the course staff from grading programming assignment submissions.
+    Each student should create a single GitLab account and submit the ID to the Google Survey sent via email. The GitLab repository should be private and structured like the assignment folder [here](https://github.com/douglascraigschmidt/CS253/), i.e., there should be a separate directory for each assignment. Failure to follow this structure will prevent the course staff from grading programming assignment submissions.
 
 10. **What is the process for initial submissions and resubmissions of programming assignments?**
 
