@@ -3,3 +3,7 @@ The following are the various due dates for the programming assignments in this 
 [Assignment 1a](https://github.com/douglascraigschmidt/CS253/tree/master/assignments/assignment1a)
 * Initial submission: Wednesday, September 2nd, 2020
 * Revised submission: with assignment 1b submission
+
+[Assignment 1b](https://github.com/douglascraigschmidt/CS253/tree/master/assignments/assignment1b)
+* Initial submission: Monday, September 14th, 2020
+* Revised submission: with assignment 1b final submission
