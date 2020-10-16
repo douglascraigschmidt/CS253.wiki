@@ -16,4 +16,4 @@ The following are the various due dates for the programming assignments in this 
 * Revised submission: with assignment 2b submission
 
 [Assignment 2 final](https://github.com/douglascraigschmidt/CS253/tree/master/assignment2b)
-* Final submission: Tuesday, October 19th, 2020
+* Final submission: Tuesday, October 20th, 2020
