@@ -96,4 +96,4 @@ number found in the Android Studio IDE "about" dialog) then the "android" variab
 
                 android : '4.1.0'
 
-Normally, the IDE will prompt you to automatically upgrade that version number when you load an old project. But sometimes students miss that prompt or dismiss it, so if you're having weird problems then you'll need to update this value in the build.gradle file manually.
+    Normally the IDE will prompt you to automatically upgrade that version number when you load an old project. But sometimes students miss that prompt or dismiss it, so if you're having weird problems then you'll need to update this value in the build.gradle file manually.
