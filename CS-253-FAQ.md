@@ -87,3 +87,13 @@
 14. **What is the Form and Content of the Quizzes?**
 
     The quizzes will be structured as short written answers to questions that are derived from the lectures, questions asked in class and/or on Piazza, and programming assignments.  Each quiz will include topics covered since the previous quiz (up to, but not including topics covered the day of the quiz itself since it wouldn't be possible to study for that material prior to the quiz).  A good way to study for the quizzes is to (re)watch the videos, (re)read the slides, and review the material covered on Piazza after the previous quiz.  It's particularly important to understand the common programming problems identified in the "frequently made mistakes" videos  and know how to resolve these types of problems.
+
+15. **How Can We Match the Version of Android Studio with the build.gradle Files?**
+
+    The "android" variable in the root build.gradle file in each assignment should always be changed to match the Android Studio IDE that's being used.
+For example, if you're using Android Studio 4.1.0 (which is the n.n.n version
+number found in the Android Studio IDE "about" dialog) then the "android" variable in build.gradle should be
+
+                android : '4.1.0'
+
+Normally, the IDE will prompt you to automatically upgrade that version number when you load an old project. But sometimes students miss that prompt or dismiss it, so if you're having weird problems then you'll need to update this value in the build.gradle file manually.
