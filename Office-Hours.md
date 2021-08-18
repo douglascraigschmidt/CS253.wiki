@@ -2,12 +2,15 @@
 
 # Monday
 * 8am to 8:45am: Doug Schmidt
+* 10:30an to 12:00: Hannah
 * 1:45pm to 2:30pm: Ziyang
 
 # Tuesday
+* 1:00pm to 1:45pm: Qianhui
 
 # Wednesday
 * 8am to 8:45am: Doug
+* 10:30an to 12:00: Hannah
 * 1:45pm to 2:30pm: Ziyang
 
 # Thursday
