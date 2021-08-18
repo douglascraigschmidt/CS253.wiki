@@ -23,7 +23,7 @@
 
 3. **Can students take this course if they have little/no prior experience programming Java in Android Studio?**
 
-    This course assumes that students are comfortable programming in Java and Android. If you don't have any Java or Android programming experience you should watch the material available at the Android App Development Coursera specialization website.
+    This course assumes that students are comfortable programming in Java and Android. If you don't have any Java or Android programming experience you should watch the material available at the [Android App Development](https://www.coursera.org/specializations/android-app-development) Coursera specialization website.
 
 4. **What happens if we don't submit our code for instructor review by the deadline?**
 
@@ -59,14 +59,14 @@
 
     We've created a GitHub repository for the CS 253 assignments and examples, which you can access [here](https://github.com/douglascraigschmidt/CS253). You can either install/use GitHub to access each folder in the repository (recommended) or you can download it in a single zip file (not recommended). You can browse all the Java 8 source code [here](http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/8-b132/java) and you can browse all the Android source code online [here](https://android.googlesource.com).
 
-12. **How can we enroll for free sessions of the Android App Development MOOC Specialization?**
+12. **How can we learn more about object-oriented and functional programming in modern Java?**
 
-    If you go to the individual MOOCs at
+    To learn about object-oriented programming in Java please enroll for free sessions of the Android App Development MOOC Specialization by going to the individual MOOCs at
     *   https://www.coursera.org/learn/java-for-android, 
     *   https://www.coursera.org/learn/androidapps, or 
     *   https://www.coursera.org/learn/androidapps-2 
    
-    you can enroll in them without being asked to pay and simply "audit" the courses. In contrast, if you go [here](https://www.coursera.org/specializations/android-app-development) you will be asked to pay and receive a verified certificate for the courses, which you probably don't want to do ;-)
+    you can enroll in them without being asked to pay and simply "audit" the courses. In contrast, if you go [here](https://www.coursera.org/specializations/android-app-development) you will be asked to pay and receive a verified certificate for the courses, which you probably don't want to do.  Likewise, to learn about functional programming in Java please check out my [YouTube playlist](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp57EQIDnyQ3F-8EqW4ejz8V).
 
 13. **How Do I Pull New Assignments from the Instructor Repository onto My Gitlab Repository?**
 
@@ -90,8 +90,7 @@
 
 15. **How Can We Match the Version of Android Studio with the build.gradle Files?**
 
-    The "android" variable in the root build.gradle file in each assignment should always be changed to match the Android Studio IDE that's being used.
-For example, if you're using Android Studio 4.1.0 (which is the n.n.n version
+    The "android" variable in the root build.gradle file in each assignment should always be changed to match the Android Studio IDE that's being used. For example, if you're using Android Studio 4.1.0 (which is the n.n.n version
 number found in the Android Studio IDE "about" dialog) then the "android" variable in build.gradle should be
 
                 android : '4.1.0'
