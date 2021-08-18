@@ -66,7 +66,7 @@
     *   https://www.coursera.org/learn/androidapps, or 
     *   https://www.coursera.org/learn/androidapps-2 
    
-    you can enroll in them without being asked to pay and simply "audit" the courses. In contrast, if you go [here](https://www.coursera.org/specializations/android-app-development) you will be asked to pay and receive a verified certificate for the courses, which you probably don't want to do.  Likewise, to learn about functional programming in Java please check out my [YouTube playlist](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp57EQIDnyQ3F-8EqW4ejz8V).
+    you can enroll in them without being asked to pay and simply "audit" the courses. In contrast, if you go [here](https://www.coursera.org/specializations/android-app-development) you will be asked to pay and receive a verified certificate for the courses, which you probably don't want to do.  Likewise, to learn about functional programming in modern Java please check out my [YouTube playlist](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp57EQIDnyQ3F-8EqW4ejz8V).
 
 13. **How Do I Pull New Assignments from the Instructor Repository onto My Gitlab Repository?**
 
