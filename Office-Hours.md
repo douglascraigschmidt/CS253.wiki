@@ -6,7 +6,7 @@
 * 1:45pm to 2:30pm: Ziyang
 
 # Tuesday
-* 1:00pm to 1:45pm: Qianhui (via Zoom)
+* 1:00pm to 2:15pm: Qianhui (via Zoom)
 
 # Wednesday
 * 8am to 8:45am: Doug
@@ -14,6 +14,7 @@
 * 1:45pm to 2:30pm: Ziyang
 
 # Thursday
+* 1:00pm to 2:15pm: Qianhui (via Zoom)
 
 # Friday
 * 1:45pm to 3:30pm: Ziyang
