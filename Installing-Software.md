@@ -2,16 +2,16 @@ All the assignments and example source code provided at
 
 [https://github.com/douglascraigschmidt/CS253](https://github.com/douglascraigschmidt/CS253)  
 
-are designed for use with Java 8 and Android Studio. 
+are designed for use with modern Java and Android Studio. 
 
-The latest version of Android Studio is available for download from <A HREF="https://developer.android.com/studio">here</A>.  You'll need to download/install the Android 11/10+ version API level 30(which can be downloaded via Android Studio's <A HREF="https://developer.android.com/studio/command-line/sdkmanager">SDK manager</A>) and the Java 8 SDK (which should be bundled along with the Android SDK).  You can download all the Java 8 source code <A HREF="jdk8.java.net/download.html ">here</a> and you
+The latest version of Android Studio is available for download from <A HREF="https://developer.android.com/studio">here</A>.  You'll need to download/install the Android 11 version API level 30 (which can be downloaded via Android Studio's <A HREF="https://developer.android.com/studio/command-line/sdkmanager">SDK manager</A>) and the Java SDK (which should be bundled along with the Android SDK).  You can download all the Java source code <A HREF="jdk8.java.net/download.html ">here</a> and you
 can download all the Android source code online <A HREF="http://source.android.com">here</a>.
 
 You will be required to make a GitLab account.  You may do so [here](https://gitlab.com/users/sign_in) (see 'New User' if you do not yet have an account).  Once you have created your account and have logged in you will find a screen that looks like this:
 
 ![Homepage](http://www.dre.vanderbilt.edu/~schmidt/cs253/Git/git-1.png)
 
-Click the 'Create a project' button to create your own repository for your coursework.  Please update the Project name box to read "cs-253-fall-2020" and make sure the Visibility Level is set to "private", as shown in the following screenshot:
+Click the 'Create a project' button to create your own repository for your coursework.  Please update the Project name box to read "cs-253-fall-2021" and make sure the Visibility Level is set to "private", as shown in the following screenshot:
 
 ![Create project](http://www.dre.vanderbilt.edu/~schmidt/cs253/Git/git-2.png)
 
