@@ -2,13 +2,13 @@
 
     Upon completing this course, students should be able to:
 
-    *   Recognize the inherent and accidental complexities involved with developing concurrent and parallel software in Java running on the Android platform.
+    *   Recognize the inherent and accidental complexities involved with developing concurrent and parallel software in Java running on the Android and Spring middleware platforms.
 
     *   Understand how pattern-oriented software architecture and framework techniques can and cannot help to alleviate these complexities.
 
-    *   Be fluent in the use of Java 8 object-oriented and functional programming mechanisms, particularly as they pertain to concurrent and parallel programs.
+    *   Be fluent in the use of modern Java object-oriented and functional programming mechanisms, particularly as they pertain to concurrent and parallel programs.
 
-    *   Apply patterns and frameworks to develop reusable and resilient concurrent and parallel applications and services using the Java programming language and Android middleware.
+    *   Apply patterns and frameworks to develop reusable and resilient concurrent and parallel applications and services using the Java programming language and Android/Spring middleware platforms.
 
     *   Know where to find additional sources of information on how to program mobile applications and services on Android handheld systems.
 
