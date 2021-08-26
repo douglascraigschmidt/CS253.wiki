@@ -2,7 +2,7 @@
 
 # Monday
 * 8am to 8:45am: Doug Schmidt
-* 10:30an to 12:00: Hannah
+* 10:15am to 12:15: Hannah (in-person in FGH 226)
 * 1:45pm to 2:30pm: Ziyang (in-person in FGH 226)
 
 # Tuesday
@@ -10,7 +10,7 @@
 
 # Wednesday
 * 8am to 8:45am: Doug
-* 10:30an to 12:00: Hannah
+* 10:15am to 12:15: Hannah (in-person in FGH 226)
 * 1:45pm to 2:30pm: Ziyang (in-person in FGH 226)
 
 # Thursday
