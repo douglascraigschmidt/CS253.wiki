@@ -101,12 +101,8 @@ number found in the Android Studio IDE "about" dialog) then the "android" variab
 
     It's very important that later assignment submissions fix any/all problems identified by the unit tests in previous assignments.  In particular, the goal should be to pass 100% of the unit tests for any given assignment.  To incentivize this "cumulative quality" model, each unit test from a previous assignment that is not fixed in a current assignment will receive a 5% penalty.
 
-There's nothing different in this class than all other Vandy non-group-oriented CS courses.  In particular, all your work must be your own, which means that you can't collaborate with other students or tutors on graded assessments (e.g., quizzes and programming assignments). 
-
 17. **Since we are to work individually on assignments how we can collaborate effectively or meaningfully with other students via Piazza, with external resources (e.g. tutors etc.), during office hours?**
 
     This class is just all other Vandy non-group-oriented CS courses, i.e., all your work must be your own, which means that you can't collaborate with other students or tutors on graded assessments (e.g., quizzes and programming assignments). Naturally, you are welcome to post general questions to piazza. However, if you have specific questions about your code please don't post your code to piazza, but instead come to office hours or send me a "private" post on piazza.  You are also welcome to ask specific questions about your solutions during office hours, just like any other course in Vandy CS.
 
-
-
-Naturally, as with all other Vandy non-group-oriented CS courses you're welcome to come to office hours and/or post general questions to piazza and we'll be happy to discuss your questions with you.
+    Naturally, as with all other Vandy non-group-oriented CS courses you're welcome to come to office hours and/or post general questions to piazza and we'll be happy to discuss your questions with you.
