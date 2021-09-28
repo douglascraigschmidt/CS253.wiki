@@ -104,3 +104,7 @@ number found in the Android Studio IDE "about" dialog) then the "android" variab
 17. **Since we are to work individually on assignments how we can collaborate effectively or meaningfully with other students via Piazza, with external resources (e.g. tutors etc.), during office hours?**
 
     This class is just all other Vandy non-group-oriented CS courses, i.e., all your work must be your own, which means that you can't collaborate with other students or tutors on graded assessments (e.g., quizzes and programming assignments). Naturally, you are welcome to post general questions to piazza. However, if you have specific questions about your code please don't post your code to piazza, but instead come to office hours or send me a "private" post on piazza. You are also welcome to ask specific questions about your solutions during office hours, just like any other course in Vandy CS.
+
+18. **When are the final revised submissions due for each programming assignment?**
+
+    The date for the revised version of each assignment will be posted after I have reviewed the initial submissions of that assignment and have thus been able to assess how much time will be required for students to address my comments.
