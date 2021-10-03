@@ -6,7 +6,7 @@ The following are the various due dates for the programming assignments in this 
 
 [Assignment 1b](https://github.com/douglascraigschmidt/CS253/tree/master/assignment1b)
 * Initial submission: Tuesday, September 21st, 2021 by 11:59pm
-* Revised submission: with assignment 1b final submission
+* Revised submission: Monday, October 4th, 2021 by 11:59pm
 
 [Assignment 2](https://github.com/douglascraigschmidt/CS253/tree/master/assignment2)
 * Initial submission: Thursday, October 7th, 2021 by 11:59pm
