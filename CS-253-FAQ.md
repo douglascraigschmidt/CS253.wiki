@@ -38,7 +38,7 @@
     Anyone is welcome to view the [programming assignments](https://github.com/douglascraigschmidt/CS253/tree/master/assignments) and [lecture material](http://www.dre.vanderbilt.edu/~schmidt/cs253#lectures). However, only Vanderbilt students can enroll in this class and access the other material at the course website. Much of this material is available in my [LiveLessons](http://www.dre.vanderbilt.edu/~schmidt/LiveLessons) tutorial videos.
 
 7. **When will the screencasts and PDF slides of the class lectures be available?**
-    The screencasts and PDF slides will be posted by the morning after the class lecture is given (or earlier if time permits). There are typically two lectures a week (Monday and Wednesday), but the lectures aren't always published as screencasts, depending on what is covered that day. In particular, the answers to quizzes and programming assignments aren't posted as screencasts.
+    The screencasts and PDF slides will be posted later in the day after the class lecture is given. There are typically two lectures a week (Monday and Wednesday), but the lectures aren't always published as screencasts, depending on what is covered that day. In particular, the answers to quizzes and programming assignments aren't posted as screencasts.  Moreover, the slides (and topics covered) often change right up to the start of class, so they are not available ahead of time.  
 
 8. **What information (if any) is needed at the top of the programming assignment submissions?**
 
