@@ -16,6 +16,10 @@ The following are the various due dates for the programming assignments in this 
 * Initial submission: Wednesday, November 3rd, 2021 by 11:59pm
 * Revised submission: Monday, November 15, 2021 by 11:59pm
 
-[Assignment 4](https://github.com/douglascraigschmidt/CS253/tree/master/assignment4a)
+[Assignment 4a](https://github.com/douglascraigschmidt/CS253/tree/master/assignment4a)
 * Initial submission: Friday, November 19th, 2021 by 11:59pm
-* Revised submission: with assignment 4 final submission
+* Revised submission: with assignment 4b final submission
+
+[Assignment 4b](https://github.com/douglascraigschmidt/CS253/tree/master/assignment4b)
+* Initial submission: Friday, December 10th, 2021 by 11:59pm
+* Revised submission: with assignment 4b final submission
