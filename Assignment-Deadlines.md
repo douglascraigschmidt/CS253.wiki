@@ -22,4 +22,4 @@ The following are the various due dates for the programming assignments in this 
 
 [Assignment 4b](https://github.com/douglascraigschmidt/CS253/tree/master/assignment4b)
 * Initial submission: Friday, December 10th, 2021 by 11:59pm
-* Revised submission: Saturday, December 18th, by 9pm central time
+* Revised submission: Friday, December 17th, 2021 by 11:59pm
