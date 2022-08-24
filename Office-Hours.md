@@ -1,12 +1,12 @@
 **Office hours are held in person and/or by Zoom, as described below. Please see the Piazza site for the relevant Zoom URLs.**
 
 # Monday
-* 8am to 8:45am: Doug Schmidt
+* 10am to 11am: Doug Schmidt (in front of the Wond'ry)
 
 # Tuesday
 
 # Wednesday
-* 8am to 8:45am: Doug
+* 10am to 11am: Doug Schmidt (in front of the Wond'ry)
 
 # Thursday
 
