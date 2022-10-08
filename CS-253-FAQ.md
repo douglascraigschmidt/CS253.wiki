@@ -108,3 +108,7 @@ number found in the Android Studio IDE "about" dialog) then the "android" variab
 18. **When are the final revised submissions due for each programming assignment?**
 
     The date for the revised version of each assignment will be posted [here](https://github.com/douglascraigschmidt/CS253/wiki/Assignment-Deadlines) after I have reviewed the initial submissions of that assignment and have thus been able to assess how much time will be required for students to address my comments. Two-part assignments (e.g., assignment 1a and assignment 1b) will be graded as a single unit after the final solution for the "b" part of the assignment has been submitted, so make sure to integrate your solution for assignment *a into your solution for assignment *b.  There will be a separate Google submission form for each part of these two-part assignments.
+
+19. **How can we get help on our programming assignments?**
+
+    If you need help on your programming assignments please post questions to the piazza discussion forum.  If your question requires the course staff to inspect your source code or project configuration please post the question privately after first pushing your code and project to your GitLab repo.  Make sure to indicate which GitLab repo belongs to you so that we can review the right project efficiently.
