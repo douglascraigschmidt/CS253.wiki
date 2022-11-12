@@ -112,3 +112,7 @@ number found in the Android Studio IDE "about" dialog) then the "android" variab
 19. **How can we get help on our programming assignments?**
 
     If you need help on your programming assignments please post questions to the piazza discussion forum.  If your question requires the course staff to inspect your source code or project configuration please post the question privately after first pushing your code and project to your GitLab repo.  Make sure to indicate which GitLab repo belongs to you so that we can review the right project efficiently.
+
+20. **Is It Necessary to Fix Defects from Previous Assignments in Later Assignments or is Each Assignment Graded Independently?**
+
+    It's very important that later assignment submissions fix any/all problems identified by the unit tests in previous assignments.  In particular, the goal should be to pass 100% of the unit tests for any given assignment.  To incentivize this "cumulative quality" model, each unit test from a previous assignment that is not fixed in a current assignment will receive a 5% penalty.
