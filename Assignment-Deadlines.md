@@ -21,5 +21,5 @@ The following are the various due dates for the programming assignments in this 
 * Final submission: with Assignment 4b's final submission
 
 [Assignment 4b](https://github.com/douglascraigschmidt/CS253/tree/master/assignment4b)
-* Initial submission: Thursday, December 1st, 2022 by 11:59pm
+* Initial submission: Monday, December 5th, 2022 by 11:59pm
 * Final submission: TBD
