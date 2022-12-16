@@ -116,3 +116,8 @@ number found in the Android Studio IDE "about" dialog) then the "android" variab
 20. **Is It Necessary to Fix Defects from Previous Assignments in Later Assignments or is Each Assignment Graded Independently?**
 
     It's very important that later assignment submissions fix any/all problems identified by the unit tests in previous assignments.  In particular, the goal should be to pass 100% of the unit tests for any given assignment.  To incentivize this "cumulative quality" model, each unit test from a previous assignment that is not fixed in a current assignment will receive a 5% penalty.
+
+21. **Is it required to submit programming assignment solutions for the initial review?**
+
+    Initial submissions that aren't turned in by the due date/time will not be reviewed by the course instructor.  Moreover, students who do not submit their assignments for review on time will receive a 0 for their final grade on the assignment. The code submitted to the course instructor for review must compile correctly "out-of-the-box" and must make a "good faith" effort
+to address all the "TODO" comments and follow the specification. Submissions that do not meet these criteria will not be reviewed and will receive a 0 as the final grade.
