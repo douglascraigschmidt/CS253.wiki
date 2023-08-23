@@ -10,9 +10,7 @@
 * 10am to 11am: Doug Schmidt (in front of the Wond'ry)
 
 # Thursday
-* 9am to 10am: Jiaxin He
 
 # Friday
-* 9am to 10am: Jiaxin He
 
 
