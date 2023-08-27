@@ -130,7 +130,7 @@ to address all the "TODO" comments and follow the specification. Submissions tha
 
     What does this error message and and how can we fix it?
 
-                `fatal: Could not read from remote repository.`
-                `Please make sure you have the correct access rights and the repository exists.`
+                fatal: Could not read from remote repository.
+                Please make sure you have the correct access rights and the repository exists.
 
 This typically occurs when you either haven't setup your SSH key correct or your SSH agent isn't running.  Please seem FAQ item #22 for instructions on setting up your SSH key and [here](https://stackoverflow.com/a/69992322) for suggestions on running your SSH agent.
