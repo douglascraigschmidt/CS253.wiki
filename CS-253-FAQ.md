@@ -125,3 +125,14 @@ to address all the "TODO" comments and follow the specification. Submissions tha
 22. **How can we generate an SSH key for use with GitLab and GitHub?**
 
     GitHub has great docs for SSH key generation [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
+
+23. **What Does This "Fatal" Error Message Mean and How to Correct It?**
+
+    What does this error message and and how can we fix it?
+
+fatal: Could not read from remote repository.
+
+Please make sure you have the correct access rights
+and the repository exists.
+
+This typically occurs when you either haven't setup your SSH key correct or your SSH agent isn't running.  Please seem FAQ item #22 for instructions on setting up your SSH key and [here](https://stackoverflow.com/a/69992322) for suggestions on running your SSH agent.
