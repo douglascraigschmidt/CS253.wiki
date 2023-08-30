@@ -134,3 +134,7 @@ to address all the "TODO" comments and follow the specification. Submissions tha
                 Please make sure you have the correct access rights and the repository exists.
 
     This typically occurs when you either haven't setup your SSH key correct or your SSH agent isn't running.  Please seem FAQ item #22 for instructions on setting up your SSH key and [here](https://stackoverflow.com/a/69992322) for suggestions on running your SSH agent.
+
+24. **Is This Course Offered Every Semester?**
+
+    No, this course is offered in the Fall semester.  The course I teach in the Spring semester is described [here](https://www.dre.vanderbilt.edu/~schmidt/cs891/).
