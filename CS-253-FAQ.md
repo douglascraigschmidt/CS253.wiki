@@ -111,7 +111,7 @@ number found in the Android Studio IDE "about" dialog) then the "android" variab
 
 19. **How can we get help on our programming assignments?**
 
-    If you need help on your programming assignments please post questions to the piazza discussion forum.  If your question requires the course staff to inspect your source code or project configuration please post the question privately after first pushing your code and project to your GitLab repo.  Make sure to indicate which GitLab repo belongs to you so that we can review the right project efficiently.
+    If you need help on your programming assignments please post questions to the piazza discussion forum.  If your question requires the course staff to inspect your source code or project configuration please post the question privately after first pushing your code and project to your GitLab repo.  Make sure to indicate which GitLab repo belongs to you so that we can review the right project efficiently.  Also, make sure your code is thoroughly commented, as per the instructions [here](https://www.dre.vanderbilt.edu/~schmidt/cs253/commenting.html).  Code that is not commented will not be reviewed.
 
 20. **Is It Necessary to Fix Defects from Previous Assignments in Later Assignments or is Each Assignment Graded Independently?**
 
