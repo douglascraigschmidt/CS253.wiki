@@ -119,8 +119,8 @@ number found in the Android Studio IDE "about" dialog) then the "android" variab
 
 21. **Is it required to submit programming assignment solutions for the initial review?**
 
-    Initial submissions that aren't turned in by the due date/time will not be reviewed by the course instructor.  Moreover, students who do not submit their assignments for review on time will receive a 0 for their final grade on the assignment. The code submitted to the course instructor for review must compile correctly "out-of-the-box" and must make a "good faith" effort
-to address all the "TODO" comments and follow the specification. Submissions that do not meet these criteria will not be reviewed and will receive a 0 as the final grade.
+    Initial submissions that aren't turned in by the due date/time will not be reviewed by the course instructor. The code submitted to the course instructor for review must compile correctly "out-of-the-box" and must make a "good faith" effort
+to address all the "TODO" comments and follow the specification. Make sure not to remove the "TODO" markers.  Submissions that do not meet these criteria will not be reviewed.
 
 22. **How can we generate an SSH key for use with GitLab and GitHub?**
 
