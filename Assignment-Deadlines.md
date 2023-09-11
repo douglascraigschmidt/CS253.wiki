@@ -2,5 +2,5 @@ The following are the various due dates for the programming assignments in this 
 
 [Assignment 1](https://github.com/douglascraigschmidt/CS253/tree/master/assignment1)
 * Initial submission: Friday, September 8th, 2023 by 11:59pm
-* Revised submission: with assignment 1 final submission
+* Revised submission: Thursday, September 14th, 2023 by 11:59pm
 
