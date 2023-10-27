@@ -15,3 +15,7 @@ The following are the various due dates for the programming assignments in this 
 [Assignment 3b](https://github.com/douglascraigschmidt/CS253/tree/master/assignment3b)
 * Initial submission: Wednesday, October 25th, 2023 by 11:59pm
 * Revised submission: Tuesday, October 31st, 2023 by 11:59pm
+
+[Assignment 4](https://github.com/douglascraigschmidt/CS253/tree/master/assignment4)
+* Initial submission: Wednesday, November 8th, 2023 by 11:59pm
+* Revised submission: with the final submission of assignment 4
